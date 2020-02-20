@@ -1,14 +1,11 @@
+In this page, you will find the latest list of Frequently Answer Questions related to TransLink's Regional Transportation Model.
+
 ## Table of Contents  
 * [Data and Inputs](#inputs)
 * [Model Algorithms](#algorithms)
 * [Analyzing Outputs](#outputs)
 
 <br></br>
-
-# Frequently Answered Questions (FAQs)
-
-In this page, you will find the latest list of Frequently Answer Questions related to TransLink's Regional Transportation Model.
-
 <!-- COMMENT: Start of Data and Inputs Section -->
 <a name="inputs"/>
 
@@ -22,6 +19,7 @@ In this page, you will find the latest list of Frequently Answer Questions relat
 
 ![network_lanes](https://raw.githubusercontent.com/TransLinkForecasting/rtmdoc/master/wiki/img/faqs/network_lanes.png)
 
+<br></br>
 <!-- COMMENT: Start of Algorithm Section -->
 <a name="algorithms"/>
 
@@ -29,10 +27,13 @@ In this page, you will find the latest list of Frequently Answer Questions relat
 
 ### Question topic
 
-
+<br></br>
 <!-- COMMENT: Start of Outputs Section -->
 <a name="outputs"/>
 
 ## Analyzing Outputs
 
 ### Question topic
+
+<br></br>
+<!-- COMMENT: End of Page -->
